@@ -1,0 +1,660 @@
+.rssc-billing-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.rssc-billing-main,
+.rssc-billing-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rssc-billing-section-label {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8c8a80;
+  margin-bottom: -8px;
+}
+
+.rssc-billing-summary-grid,
+.rssc-billing-trigger-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rssc-billing-summary-grid .rssc-card__title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.rssc-billing-summary-grid .rssc-card__meta {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rssc-billing-trigger-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 100%;
+}
+
+.rssc-billing-trigger-card[data-focused="true"] {
+  border-color: #c7d2fe;
+  background: #fcfcff;
+  box-shadow: 0 0 0 1px rgba(61, 90, 254, 0.08), 0 10px 24px rgba(23, 23, 23, 0.06);
+}
+
+.rssc-billing-trigger-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-trigger-card__title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-billing-trigger-card__value {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+  color: #171717;
+}
+
+.rssc-billing-trigger-card__description {
+  font-size: 12px;
+  line-height: 16px;
+  color: #6f6d64;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rssc-billing-list-shell {
+  border: 1px solid #e8e8e3;
+  border-radius: 18px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.rssc-billing-list-toolbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  border-bottom: 1px solid #f1f1ee;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-list-toolbar__main,
+.rssc-billing-list-toolbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-list-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-right: 8px;
+}
+
+.rssc-billing-list-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-billing-list-description {
+  font-size: 13px;
+  line-height: 18px;
+  color: #6f6d64;
+}
+
+.rssc-billing-tabs {
+  flex-shrink: 0;
+}
+
+.rssc-billing-search {
+  min-width: 240px;
+}
+
+.rssc-billing-list-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.25fr) minmax(0, 0.9fr) minmax(0, 1fr);
+  gap: 20px;
+  padding: 14px 20px 12px;
+  background: #fcfcfb;
+  border-bottom: 1px solid #e8e8e3;
+  color: #6f6d64;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.rssc-billing-list-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-billing-row {
+  appearance: none;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #f1f1ee;
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.25fr) minmax(0, 0.9fr) minmax(0, 1fr);
+  gap: 20px;
+  padding: 18px 20px;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    box-shadow 140ms ease;
+}
+
+.rssc-billing-row:hover {
+  background: #fcfcfb;
+}
+
+.rssc-billing-row[data-selected="true"] {
+  background: #f8f9ff;
+  box-shadow: inset 3px 0 0 #4f46e5;
+}
+
+.rssc-billing-row[data-reviewed="true"] {
+  background: #fbfbfa;
+}
+
+.rssc-billing-row:last-child {
+  border-bottom: none;
+}
+
+.rssc-billing-row__member,
+.rssc-billing-row__state,
+.rssc-billing-row__amount,
+.rssc-billing-row__action {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.rssc-billing-row__member-name,
+.rssc-billing-row__amount-value,
+.rssc-billing-row__action-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-billing-row__member-meta,
+.rssc-billing-row__state-copy,
+.rssc-billing-row__amount-meta,
+.rssc-billing-row__amount-subtle,
+.rssc-billing-row__action-meta {
+  font-size: 13px;
+  line-height: 18px;
+  color: #6f6d64;
+}
+
+.rssc-billing-row__badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-list-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px 16px;
+  border-top: 1px solid #f1f1ee;
+  background: #fcfcfb;
+  color: #6f6d64;
+  font-size: 12px;
+  line-height: 16px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-reviewed-reset {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #3f3e38;
+  font: inherit;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.rssc-billing-detail-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rssc-billing-detail-badges,
+.rssc-billing-flag-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-member-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  line-height: 18px;
+  color: #6f6d64;
+}
+
+.rssc-billing-member-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #171717;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.rssc-billing-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 12px;
+  padding: 16px 0;
+  border-top: 1px solid #f1f1ee;
+  border-bottom: 1px solid #f1f1ee;
+}
+
+.rssc-billing-detail-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rssc-billing-detail-label,
+.rssc-billing-detail-section-title {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8c8a80;
+}
+
+.rssc-billing-detail-value {
+  font-size: 13px;
+  line-height: 18px;
+  color: #171717;
+}
+
+.rssc-billing-detail-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rssc-billing-detail-section p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 19px;
+  color: #4b4a45;
+}
+
+.rssc-billing-action-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rssc-billing-history-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border: 1px solid #f1f1ee;
+  border-radius: 12px;
+  background: #fcfcfb;
+}
+
+.rssc-billing-history-item__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-history-item__title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #171717;
+}
+
+.rssc-billing-history-item__meta,
+.rssc-billing-history-item__detail,
+.rssc-billing-empty-copy {
+  font-size: 12px;
+  line-height: 17px;
+  color: #6f6d64;
+}
+
+.rssc-billing-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-left: 8px;
+}
+
+.rssc-billing-timeline-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 12px;
+  position: relative;
+}
+
+/* vertical line between dots */
+.rssc-billing-timeline-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 16px;
+  bottom: 0;
+  width: 1px;
+  background: #e8e8e3;
+}
+
+.rssc-billing-timeline-item__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c7d2fe;
+  border: 1.5px solid #818cf8;
+  flex-shrink: 0;
+  margin-top: 5px;
+  position: relative;
+  z-index: 1;
+}
+
+.rssc-billing-timeline-item__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding-bottom: 14px;
+}
+
+.rssc-billing-timeline-item:last-child .rssc-billing-timeline-item__body {
+  padding-bottom: 0;
+}
+
+.rssc-billing-timeline-date {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #8c8a80;
+}
+
+.rssc-billing-timeline-text {
+  font-size: 13px;
+  line-height: 18px;
+  color: #3f3e38;
+}
+
+.rssc-billing-ops-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rssc-billing-ops-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.rssc-billing-ops-item__icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: #f5f5f2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #3f3e38;
+}
+
+.rssc-billing-ops-item__title {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #171717;
+  margin-bottom: 2px;
+}
+
+.rssc-billing-ops-item__meta {
+  display: block;
+  font-size: 13px;
+  line-height: 18px;
+  color: #6f6d64;
+}
+
+.rssc-billing-export-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rssc-billing-export-row {
+  appearance: none;
+  border: 1px solid #f1f1ee;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.rssc-billing-export-row:hover {
+  background: #fcfcfb;
+}
+
+.rssc-billing-export-row__main,
+.rssc-billing-export-row__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rssc-billing-export-row__actions {
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+}
+
+.rssc-billing-export-row__main {
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.rssc-billing-export-row__title,
+.rssc-billing-export-run__title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #171717;
+}
+
+.rssc-billing-export-row__meta,
+.rssc-billing-export-run__meta,
+.rssc-billing-export-run__detail {
+  font-size: 12px;
+  line-height: 17px;
+  color: #6f6d64;
+}
+
+.rssc-billing-export-runs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f1f1ee;
+}
+
+.rssc-billing-export-run {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fcfcfb;
+  border: 1px solid #f1f1ee;
+}
+
+.rssc-billing-export-run__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rssc-billing-modal {
+  max-width: 560px;
+}
+
+.rssc-billing-modal-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #f1f1ee;
+  border-radius: 12px;
+  background: #fcfcfb;
+}
+
+.rssc-billing-modal-summary__value {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+  margin-top: 4px;
+}
+
+.rssc-billing-modal-summary__meta {
+  font-size: 12px;
+  line-height: 17px;
+  color: #6f6d64;
+}
+
+@media (max-width: 1279px) {
+  .rssc-billing-summary-grid,
+  .rssc-billing-trigger-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rssc-billing-export-runs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rssc-billing-list-head,
+  .rssc-billing-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1023px) {
+  .rssc-billing-search {
+    min-width: 100%;
+  }
+
+  .rssc-billing-list-toolbar__actions {
+    width: 100%;
+  }
+
+  .rssc-billing-list-toolbar__actions > * {
+    flex: 1 1 220px;
+  }
+}
+
+@media (max-width: 767px) {
+  .rssc-billing-summary-grid,
+  .rssc-billing-trigger-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rssc-billing-list-toolbar__main,
+  .rssc-billing-list-toolbar__actions {
+    width: 100%;
+  }
+
+  .rssc-billing-list-toolbar__actions > * {
+    width: 100%;
+  }
+
+  .rssc-billing-list-head {
+    display: none;
+  }
+
+  .rssc-billing-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .rssc-billing-detail-grid,
+  .rssc-billing-modal-summary,
+  .rssc-billing-export-runs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rssc-billing-export-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,549 @@
+.rssc-reports-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.rssc-reports-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rssc-reports-header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rssc-reports-trigger-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rssc-reports-trigger-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 100%;
+}
+
+.rssc-reports-trigger-card[data-focused="true"] {
+  border-color: #C7D2FE;
+  background: #FCFCFF;
+  box-shadow: 0 0 0 1px rgba(61, 90, 254, 0.08), 0 10px 24px rgba(23, 23, 23, 0.06);
+}
+
+.rssc-reports-trigger-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-trigger-card__focus {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8C8A80;
+}
+
+.rssc-reports-trigger-card__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+  color: #171717;
+}
+
+.rssc-reports-trigger-card__value {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 36px;
+  color: #171717;
+}
+
+.rssc-reports-trigger-card__description {
+  font-size: 13px;
+  line-height: 18px;
+  color: #6F6D64;
+}
+
+.rssc-reports-trigger-card__preview {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #F1F1EE;
+}
+
+.rssc-reports-trigger-card__preview-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rssc-reports-trigger-card__preview-name {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #171717;
+}
+
+.rssc-reports-trigger-card__preview-note {
+  font-size: 12px;
+  line-height: 16px;
+  color: #8C8A80;
+}
+
+.rssc-reports-trigger-card__actions-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-top: 12px;
+  border-top: 1px solid #F1F1EE;
+  margin-top: auto;
+}
+
+.rssc-reports-trigger-card__actions-list li {
+  font-size: 12px;
+  color: #8C8A80;
+  line-height: 17px;
+  padding-left: 11px;
+  position: relative;
+}
+
+.rssc-reports-trigger-card__actions-list li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+  color: #C4C2BA;
+}
+
+.rssc-reports-surface {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.rssc-reports-list-shell {
+  border: 1px solid #E8E8E3;
+  border-radius: 18px;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.rssc-reports-list-toolbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  border-bottom: 1px solid #F1F1EE;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-list-toolbar__main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-list-toolbar__heading,
+.rssc-reports-list-toolbar__actions,
+.rssc-reports-list-toolbar__filters {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-list-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-reports-list-description {
+  font-size: 13px;
+  line-height: 18px;
+  color: #6F6D64;
+}
+
+.rssc-reports-search {
+  min-width: 240px;
+}
+
+.rssc-reports-list-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.9fr) minmax(0, 1fr);
+  gap: 20px;
+  padding: 14px 20px 12px;
+  background: #FCFCFB;
+  border-bottom: 1px solid #E8E8E3;
+  color: #6F6D64;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.rssc-reports-list-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-reports-focus-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 20px;
+  background: #FCFCFB;
+  border-bottom: 1px solid #F1F1EE;
+}
+
+.rssc-reports-saved-filters {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 20px 12px;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-saved-filters__label {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8C8A80;
+  padding-top: 8px;
+}
+
+.rssc-reports-saved-filters__list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-saved-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 32px;
+  padding-left: 12px;
+  border: 1px solid #E8E8E3;
+  border-radius: 999px;
+  background: #FFFFFF;
+}
+
+.rssc-reports-saved-filter-chip[data-active="true"] {
+  border-color: #C7D2FE;
+  background: #EEF2FF;
+}
+
+.rssc-reports-saved-filter-chip__button,
+.rssc-reports-saved-filter-chip__remove {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #4B4A45;
+  font: inherit;
+  cursor: pointer;
+}
+
+.rssc-reports-saved-filter-chip__button {
+  padding: 0;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.rssc-reports-saved-filter-chip__remove {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #8C8A80;
+}
+
+.rssc-reports-saved-filter-chip__remove:hover {
+  background: rgba(23, 23, 23, 0.06);
+  color: #171717;
+}
+
+.rssc-reports-focus-banner__label {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8C8A80;
+}
+
+.rssc-reports-focus-banner__title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-reports-focus-banner__description {
+  font-size: 13px;
+  line-height: 18px;
+  color: #6F6D64;
+}
+
+.rssc-reports-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.9fr) minmax(0, 1fr);
+  gap: 20px;
+  padding: 18px 20px;
+  border-bottom: 1px solid #F1F1EE;
+}
+
+.rssc-reports-surface-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.rssc-reports-surface-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rssc-reports-surface-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-reports-surface-description {
+  font-size: 13px;
+  line-height: 18px;
+  color: #6F6D64;
+}
+
+.rssc-reports-row__identity,
+.rssc-reports-row__block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rssc-reports-row__title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-reports-row__subtitle,
+.rssc-reports-row__secondary {
+  font-size: 13px;
+  line-height: 18px;
+  color: #8C8A80;
+}
+
+.rssc-reports-row__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.rssc-reports-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #F7F7F5;
+  border: 1px solid #E8E8E3;
+  color: #4B4A45;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.rssc-reports-meta-text,
+.rssc-reports-row__eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 16px;
+  color: #8C8A80;
+}
+
+.rssc-reports-row__eyebrow {
+  display: none;
+}
+
+.rssc-reports-row__primary {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-reports-row__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.rssc-reports-empty {
+  padding: 12px;
+}
+
+.rssc-reports-modal {
+  max-width: 560px;
+}
+
+.rssc-reports-modal-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rssc-reports-modal-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid #E8E8E3;
+  border-radius: 12px;
+  background: #FCFCFB;
+}
+
+.rssc-reports-modal-card__title,
+.rssc-reports-modal-field__value {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #171717;
+}
+
+.rssc-reports-modal-card__body,
+.rssc-reports-modal-field__meta,
+.rssc-reports-modal-note {
+  font-size: 13px;
+  line-height: 18px;
+  color: #6F6D64;
+}
+
+.rssc-reports-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rssc-reports-modal-note {
+  padding: 12px 14px;
+  background: #F7F7F5;
+  border-radius: 12px;
+}
+
+.rssc-reports-table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  line-height: 16px;
+  color: #8C8A80;
+  padding: 14px 20px 16px;
+}
+
+@media (max-width: 1023px) {
+  .rssc-reports-trigger-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rssc-reports-list-head {
+    display: none;
+  }
+
+  .rssc-reports-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .rssc-reports-row__eyebrow {
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .rssc-reports-trigger-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rssc-reports-surface-head {
+    flex-direction: column;
+  }
+
+  .rssc-reports-header-actions {
+    width: 100%;
+  }
+
+  .rssc-reports-list-toolbar {
+    padding: 16px;
+  }
+
+  .rssc-reports-saved-filters {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .rssc-reports-list-toolbar__main {
+    width: 100%;
+  }
+
+  .rssc-reports-search {
+    min-width: min(100%, 240px);
+    width: 100%;
+  }
+
+  .rssc-reports-list-toolbar__filters {
+    width: 100%;
+  }
+
+  .rssc-reports-list-toolbar__filters > * {
+    flex: 1 1 180px;
+    min-width: 0;
+  }
+
+  .rssc-reports-row,
+  .rssc-reports-table-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}

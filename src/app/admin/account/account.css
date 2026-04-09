@@ -1,0 +1,118 @@
+/* ─── Back link ───────────────────────────────────────────────────────────── */
+
+.rssc-account-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: #8C8A80;
+  text-decoration: none;
+  margin-bottom: 4px;
+  transition: color 100ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-account-back:hover { color: #171717; }
+
+.rssc-account-back:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ─── Section ─────────────────────────────────────────────────────────────── */
+
+.rssc-account-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px 0;
+  border-bottom: 1px solid #F1F1EE;
+}
+
+.rssc-account-section:first-of-type { padding-top: 0; }
+
+.rssc-account-section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rssc-account-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #171717;
+  line-height: 20px;
+}
+
+.rssc-account-section-desc {
+  font-size: 12px;
+  color: #8C8A80;
+  line-height: 16px;
+}
+
+/* ─── Avatar row ──────────────────────────────────────────────────────────── */
+
+.rssc-account-avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rssc-account-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #E8E8E3;
+  color: #4B4A45;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.rssc-account-avatar-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.rssc-account-avatar-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #171717;
+  line-height: 20px;
+}
+
+.rssc-account-avatar-role {
+  font-size: 12px;
+  color: #8C8A80;
+  line-height: 16px;
+}
+
+/* ─── Toggles ─────────────────────────────────────────────────────────────── */
+
+.rssc-account-toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ─── Footer ──────────────────────────────────────────────────────────────── */
+
+.rssc-account-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 24px;
+}
+
+.rssc-account-saved {
+  font-size: 13px;
+  color: #16A34A;
+  font-weight: 500;
+}

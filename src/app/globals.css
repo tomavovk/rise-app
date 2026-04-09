@@ -1,0 +1,72 @@
+/* ─── Semantic color tokens ─────────────────────────────────────────────── */
+/*                                                                             */
+/* These mirror src/design-system/tokens/semantic.ts and                       */
+/* foundation.ts exactly. Update both places if a value changes.              */
+/* Component CSS uses these as fallbacks: var(--rssc-button-bg, var(--rssc-color-bg-surface)) */
+
+:root {
+  /* Backgrounds */
+  --rssc-color-bg-canvas: #F7F7F5;
+  --rssc-color-bg-surface: #FFFFFF;
+  --rssc-color-bg-soft: #FCFCFB;
+  --rssc-color-bg-hover: #F1F1EE;
+  --rssc-color-bg-pressed: #E8E8E3;
+  --rssc-color-bg-selected: #EEF2FF;
+
+  /* Text */
+  --rssc-color-text-primary: #171717;
+  --rssc-color-text-secondary: #4B4A45;
+  --rssc-color-text-tertiary: #8C8A80;
+
+  /* Borders */
+  --rssc-color-border-subtle: #E8E8E3;
+  --rssc-color-border-default: #DDDDD6;
+  --rssc-color-border-strong: #C9C8C0;
+}
+
+/* ─── Reset ──────────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  /* General Sans is preferred when available; otherwise fall back to the local system stack. */
+  font-family: "General Sans", var(--font-sans, system-ui), sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--rssc-color-text-primary);
+  background: var(--rssc-color-bg-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}

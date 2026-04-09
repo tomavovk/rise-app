@@ -1,0 +1,112 @@
+.rssc-settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rssc-settings-header-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rssc-settings-tabs-wrap {
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.rssc-settings-tabs {
+  display: inline-flex;
+  min-width: max-content;
+}
+
+.rssc-settings-panel,
+.rssc-settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rssc-settings-form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.rssc-settings-form-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.rssc-settings-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rssc-settings-tier-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-settings-tier-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #F1F1EE;
+}
+
+.rssc-settings-tier-row:first-child {
+  padding-top: 0;
+}
+
+.rssc-settings-tier-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.rssc-settings-tier-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.rssc-settings-tier-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #171717;
+  line-height: 20px;
+}
+
+.rssc-settings-tier-meta {
+  font-size: 12px;
+  color: #8C8A80;
+  line-height: 16px;
+}
+
+.rssc-settings-chip-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rssc-settings-unsaved-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFF7E8;
+  color: #C88719;
+}
+
+@media (max-width: 767px) {
+  .rssc-settings-form-grid--2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

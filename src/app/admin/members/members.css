@@ -1,0 +1,239 @@
+/* ─── Full-height fill chain ─────────────────────────────────────────────── */
+/*
+  Propagates flex:1 from PageLayout → inner → content → TablePattern → table
+  so the tbody scrolls and the footer stays pinned at the bottom.
+*/
+
+.rssc-members-layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.rssc-members-layout .rssc-page-layout__inner {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-members-layout .rssc-page-layout__content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-members-layout .rssc-table-pattern {
+  flex: 1;
+  min-height: 0;
+}
+
+/* ─── Table surface ──────────────────────────────────────────────────────── */
+
+.rssc-members-table {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #DDDDD6;
+  border-radius: 16px;
+  background: #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(23, 23, 23, 0.04), 0 4px 12px rgba(23, 23, 23, 0.04);
+}
+
+.rssc-members-table .rssc-table__scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+.rssc-members-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* ─── Table header ───────────────────────────────────────────────────────── */
+
+.rssc-members-table thead th {
+  height: 40px;
+  padding: 0 16px;
+  text-align: left;
+  background: #FCFCFB;
+  border-bottom: 1px solid #E8E8E3;
+  color: #8C8A80;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.rssc-members-table thead th:last-child {
+  text-align: right;
+}
+
+/* ─── Table rows ─────────────────────────────────────────────────────────── */
+
+.rssc-members-table tbody tr {
+  border-bottom: 1px solid #F1F1EE;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1);
+  cursor: pointer;
+}
+
+.rssc-members-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.rssc-members-table tbody tr:hover {
+  background: #F7F7F5;
+}
+
+/* ─── Table cells ────────────────────────────────────────────────────────── */
+
+.rssc-members-table tbody td {
+  padding: 12px 16px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.rssc-members-table tbody td:last-child {
+  text-align: right;
+}
+
+/* ─── Member name cell ───────────────────────────────────────────────────── */
+
+.rssc-members-name-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.rssc-members-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #171717;
+  line-height: 20px;
+}
+
+.rssc-members-email {
+  font-size: 12px;
+  color: #8C8A80;
+  line-height: 16px;
+}
+
+/* ─── Type cell ──────────────────────────────────────────────────────────── */
+
+.rssc-members-type {
+  font-size: 13px;
+  color: #4B4A45;
+}
+
+/* ─── Flags cell ─────────────────────────────────────────────────────────── */
+
+.rssc-members-flags {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: nowrap;
+}
+
+/* ─── View link ──────────────────────────────────────────────────────────── */
+
+.rssc-members-view-link {
+  font-size: 13px;
+  font-weight: 500;
+  color: #3D5AFE;
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 120ms cubic-bezier(0.2, 0, 0, 1);
+  white-space: nowrap;
+}
+
+.rssc-members-table tbody tr:hover .rssc-members-view-link {
+  opacity: 1;
+}
+
+.rssc-members-view-link:focus-visible {
+  opacity: 1;
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ─── Sortable column headers ────────────────────────────────────────────── */
+
+.rssc-members-sort-btn {
+  appearance: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  color: #8C8A80;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  transition: color 100ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-members-sort-btn:hover {
+  color: #4B4A45;
+}
+
+.rssc-members-sort-btn--active {
+  color: #171717;
+}
+
+.rssc-members-sort-btn:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.rssc-members-sort-icon {
+  display: flex;
+  align-items: center;
+  opacity: 0.5;
+}
+
+.rssc-members-sort-btn--active .rssc-members-sort-icon {
+  opacity: 1;
+  color: #3D5AFE;
+}
+
+/* ─── Empty state ────────────────────────────────────────────────────────── */
+
+.rssc-members-empty {
+  padding: 48px 24px;
+  text-align: center;
+  color: #8C8A80;
+  font-size: 14px;
+}
+
+/* ─── Footer ─────────────────────────────────────────────────────────────── */
+
+.rssc-members-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-top: 1px solid #F1F1EE;
+}
+
+.rssc-members-count {
+  font-size: 12px;
+  color: #8C8A80;
+}

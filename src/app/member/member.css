@@ -1,0 +1,924 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   RSSC — Member App Styles
+   Mobile-first. Max-width 430px shell, centered on desktop.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Root & Shell ────────────────────────────────────────────────────────── */
+
+.rssc-m-root {
+  min-height: 100dvh;
+  background: #EDEDE8;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.rssc-m-shell {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  min-height: 100dvh;
+  background: #FAFAF8;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 500px) {
+  .rssc-m-shell {
+    min-height: calc(100dvh - 0px);
+    box-shadow: 0 0 0 1px rgba(0,0,0,0.06), 0 8px 40px rgba(0,0,0,0.10);
+  }
+}
+
+/* ─── Top bar ─────────────────────────────────────────────────────────────── */
+
+.rssc-m-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 52px;
+  background: #FAFAF8;
+  border-bottom: 1px solid #EAEAE5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  flex-shrink: 0;
+}
+
+.rssc-m-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #171717;
+  letter-spacing: -0.015em;
+}
+
+.rssc-m-wordmark-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: #EEF2FF;
+  color: #3347E6;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rssc-m-topbar-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #3D5AFE;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+/* ─── Content area ────────────────────────────────────────────────────────── */
+
+.rssc-m-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 16px 84px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ─── Bottom nav ──────────────────────────────────────────────────────────── */
+
+.rssc-m-bottomnav {
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  height: 64px;
+  background: #FAFAF8;
+  border-top: 1px solid #EAEAE5;
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+}
+
+.rssc-m-nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-decoration: none;
+  color: #A8A59E;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: color 0.12s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rssc-m-nav-item--active {
+  color: #3D5AFE;
+}
+
+.rssc-m-nav-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* ─── Section ─────────────────────────────────────────────────────────────── */
+
+.rssc-m-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #A8A59E;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 10px;
+}
+
+/* ─── Card ────────────────────────────────────────────────────────────────── */
+
+.rssc-m-card {
+  background: #fff;
+  border: 1px solid #EAEAE5;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+/* ─── Today header ────────────────────────────────────────────────────────── */
+
+.rssc-m-today-date {
+  font-size: 20px;
+  font-weight: 700;
+  color: #171717;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.rssc-m-today-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.rssc-m-block-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #3D5AFE;
+  background: #EEF2FF;
+  border-radius: 6px;
+  padding: 3px 8px;
+}
+
+.rssc-m-block-progress {
+  font-size: 12px;
+  color: #A8A59E;
+}
+
+/* ─── Active flags strip ──────────────────────────────────────────────────── */
+
+.rssc-m-flags-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: -8px; /* pull closer to date header */
+}
+
+.rssc-m-flags-strip-label {
+  font-size: 12px;
+  color: #A8A59E;
+}
+
+.rssc-m-flags-strip-chip {
+  font-size: 12px;
+  font-weight: 600;
+  color: #92400E;
+  background: #FEF3C7;
+  border-radius: 5px;
+  padding: 2px 7px;
+}
+
+.rssc-m-flags-strip-link {
+  font-size: 12px;
+  color: #A8A59E;
+  text-decoration: none;
+  margin-left: 2px;
+}
+
+.rssc-m-flags-strip-link:hover {
+  color: #3D5AFE;
+}
+
+/* ─── WOD card ────────────────────────────────────────────────────────────── */
+
+.rssc-m-wod-parts {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rssc-m-wod-part {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rssc-m-wod-part--b {
+  padding-top: 14px;
+  border-top: 1px solid #F0F0EB;
+}
+
+.rssc-m-wod-part-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.rssc-m-wod-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  background: #EEF2FF;
+  color: #3D5AFE;
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.rssc-m-wod-badge--b {
+  background: #F0FDF4;
+  color: #16A34A;
+}
+
+.rssc-m-wod-movement {
+  font-size: 16px;
+  font-weight: 700;
+  color: #171717;
+  line-height: 1.2;
+}
+
+.rssc-m-wod-prescription {
+  font-size: 13px;
+  color: #6B6963;
+  line-height: 1.4;
+}
+
+.rssc-m-wod-cues {
+  margin: 0 0 0 30px;
+  font-size: 12px;
+  color: #8C8A80;
+  font-style: italic;
+  line-height: 1.5;
+  padding-left: 10px;
+  border-left: 2px solid #E0E7FF;
+}
+
+.rssc-m-wod-partb-text {
+  margin: 4px 0 0 30px;
+  font-family: inherit;
+  font-size: 13px;
+  color: #4B4A45;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.rssc-m-wod-rest {
+  font-size: 14px;
+  color: #C4C2BA;
+  font-style: italic;
+  padding: 8px 0;
+}
+
+/* ─── Class cards ─────────────────────────────────────────────────────────── */
+
+.rssc-m-classes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rssc-m-class-card {
+  background: #fff;
+  border: 1px solid #EAEAE5;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rssc-m-class-time {
+  font-size: 15px;
+  font-weight: 700;
+  color: #171717;
+  min-width: 48px;
+  flex-shrink: 0;
+  letter-spacing: -0.01em;
+}
+
+.rssc-m-class-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rssc-m-class-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.rssc-m-class-meta {
+  font-size: 12px;
+  color: #8C8A80;
+}
+
+.rssc-m-class-spots--low {
+  color: #D97706;
+}
+
+.rssc-m-class-spots--full {
+  color: #DC2626;
+}
+
+/* ─── Book button ─────────────────────────────────────────────────────────── */
+
+.rssc-m-book-btn {
+  flex-shrink: 0;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: none;
+  background: #3D5AFE;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.12s, transform 0.1s;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rssc-m-book-btn:active {
+  transform: scale(0.97);
+}
+
+.rssc-m-book-btn--booked {
+  background: #F0FDF4;
+  color: #16A34A;
+  cursor: default;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rssc-m-book-btn--full {
+  background: #F5F5F3;
+  color: #A8A59E;
+  cursor: not-allowed;
+}
+
+/* ─── Score log form ──────────────────────────────────────────────────────── */
+
+.rssc-m-score-workout-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #171717;
+  margin-bottom: 14px;
+}
+
+.rssc-m-score-part {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.rssc-m-score-part + .rssc-m-score-part {
+  padding-top: 16px;
+  border-top: 1px solid #F0F0EB;
+}
+
+.rssc-m-score-part-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6B6963;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.rssc-m-score-movement {
+  font-size: 15px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.rssc-m-score-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rssc-m-score-input {
+  width: 80px;
+  height: 52px;
+  border: 1.5px solid #D9D9D4;
+  border-radius: 10px;
+  padding: 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #171717;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.12s;
+  -webkit-appearance: none;
+  -moz-appearance: textfield;
+  text-align: center;
+}
+
+/* Hide spinners */
+.rssc-m-score-input::-webkit-outer-spin-button,
+.rssc-m-score-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.rssc-m-score-input:focus {
+  border-color: #3D5AFE;
+  box-shadow: 0 0 0 3px rgba(61, 90, 254, 0.1);
+}
+
+.rssc-m-score-input--wide {
+  width: 110px;
+}
+
+.rssc-m-score-input-unit {
+  font-size: 14px;
+  color: #8C8A80;
+  font-weight: 500;
+}
+
+.rssc-m-time-inputs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rssc-m-time-sep {
+  font-size: 24px;
+  font-weight: 700;
+  color: #C4C2BA;
+  line-height: 1;
+  margin: 0 2px;
+}
+
+.rssc-m-pr-hint {
+  font-size: 12px;
+  color: #8C8A80;
+}
+
+.rssc-m-pr-hint--new {
+  color: #D97706;
+  font-weight: 600;
+}
+
+.rssc-m-save-btn {
+  width: 100%;
+  height: 46px;
+  border-radius: 10px;
+  border: none;
+  background: #3D5AFE;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: background 0.12s, opacity 0.12s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rssc-m-save-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ─── Score saved state ───────────────────────────────────────────────────── */
+
+.rssc-m-score-saved {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 0 8px;
+  text-align: center;
+}
+
+.rssc-m-score-saved-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #F0FDF4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16A34A;
+}
+
+.rssc-m-score-saved-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.rssc-m-score-saved-sub {
+  font-size: 13px;
+  color: #6B6963;
+}
+
+.rssc-m-pr-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #92400E;
+}
+
+/* ─── PR list ─────────────────────────────────────────────────────────────── */
+
+.rssc-m-pr-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-m-pr-row {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  gap: 12px;
+  border-bottom: 1px solid #F5F5F3;
+}
+
+.rssc-m-pr-row:last-child {
+  border-bottom: none;
+}
+
+.rssc-m-pr-row--new {
+  background: #FFFBEB;
+  border-radius: 10px;
+  border-bottom: none;
+  margin-bottom: 4px;
+}
+
+.rssc-m-pr-movement {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #171717;
+}
+
+.rssc-m-pr-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #171717;
+  min-width: 60px;
+  text-align: right;
+}
+
+.rssc-m-pr-value--new {
+  color: #D97706;
+}
+
+.rssc-m-pr-date {
+  font-size: 12px;
+  color: #A8A59E;
+  min-width: 44px;
+  text-align: right;
+}
+
+/* ─── Leaderboard ─────────────────────────────────────────────────────────── */
+
+.rssc-m-lb-toggle-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.rssc-m-lb-toggle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rssc-m-lb-toggle-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.rssc-m-lb-toggle-sub {
+  font-size: 12px;
+  color: #8C8A80;
+}
+
+/* Simple toggle switch */
+.rssc-m-toggle {
+  position: relative;
+  width: 42px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.rssc-m-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.rssc-m-toggle-track {
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  background: #D9D9D4;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.rssc-m-toggle input:checked + .rssc-m-toggle-track {
+  background: #3D5AFE;
+}
+
+.rssc-m-toggle-track::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.rssc-m-toggle input:checked + .rssc-m-toggle-track::after {
+  transform: translateX(18px);
+}
+
+.rssc-m-lb-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-m-lb-row {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  gap: 10px;
+  border-bottom: 1px solid #F5F5F3;
+}
+
+.rssc-m-lb-row:last-child {
+  border-bottom: none;
+}
+
+.rssc-m-lb-row--me {
+  background: #EEF2FF;
+  border-radius: 10px;
+  border-bottom: none;
+  margin: 2px 0;
+}
+
+.rssc-m-lb-rank {
+  font-size: 13px;
+  font-weight: 700;
+  color: #A8A59E;
+  min-width: 24px;
+}
+
+.rssc-m-lb-rank--top {
+  color: #D97706;
+}
+
+.rssc-m-lb-name {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #171717;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rssc-m-lb-you {
+  font-size: 10px;
+  font-weight: 700;
+  color: #3D5AFE;
+  background: #EEF2FF;
+  border-radius: 4px;
+  padding: 1px 5px;
+  letter-spacing: 0.03em;
+}
+
+.rssc-m-lb-scores {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+}
+
+.rssc-m-lb-parta {
+  font-size: 13px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.rssc-m-lb-partb {
+  font-size: 11px;
+  color: #8C8A80;
+}
+
+.rssc-m-lb-hidden {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 24px 16px;
+  text-align: center;
+  color: #A8A59E;
+  font-size: 13px;
+}
+
+.rssc-m-lb-count {
+  font-size: 12px;
+  color: #A8A59E;
+  text-align: center;
+  padding: 12px 0 4px;
+}
+
+/* ─── Profile ─────────────────────────────────────────────────────────────── */
+
+.rssc-m-profile-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0 4px;
+}
+
+.rssc-m-profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #3D5AFE;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rssc-m-profile-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #171717;
+  letter-spacing: -0.02em;
+}
+
+.rssc-m-profile-tier {
+  font-size: 13px;
+  color: #6B6963;
+}
+
+.rssc-m-profile-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #F5F5F3;
+  gap: 12px;
+}
+
+.rssc-m-profile-row:last-child {
+  border-bottom: none;
+}
+
+.rssc-m-profile-label {
+  font-size: 13px;
+  color: #8C8A80;
+  flex-shrink: 0;
+}
+
+.rssc-m-profile-value {
+  font-size: 13px;
+  font-weight: 500;
+  color: #171717;
+  text-align: right;
+}
+
+.rssc-m-profile-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+
+.rssc-m-stat-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 8px;
+  background: #F5F5F3;
+  border-radius: 10px;
+}
+
+.rssc-m-stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #171717;
+  letter-spacing: -0.02em;
+}
+
+.rssc-m-stat-label {
+  font-size: 11px;
+  color: #8C8A80;
+  text-align: center;
+  line-height: 1.3;
+}
+
+/* ─── Self-select flags ───────────────────────────────────────────────────── */
+
+.rssc-m-flag-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rssc-m-flag-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rssc-m-flag-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.rssc-m-flag-desc {
+  font-size: 12px;
+  color: #8C8A80;
+  line-height: 1.4;
+}
+
+.rssc-m-flags-note {
+  font-size: 12px;
+  color: #A8A59E;
+  margin-top: 6px;
+  padding: 0 2px;
+}
+
+/* ─── Membership note ─────────────────────────────────────────────────────── */
+
+.rssc-m-membership-note {
+  background: #F5F5F3;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 13px;
+  color: #6B6963;
+  line-height: 1.5;
+}

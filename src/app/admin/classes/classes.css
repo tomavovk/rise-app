@@ -1,0 +1,428 @@
+/* ─── Full-height layout chain ───────────────────────────────────────────── */
+
+.rssc-classes-layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.rssc-classes-layout .rssc-page-layout__inner {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.rssc-classes-layout .rssc-page-layout__content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── 50/50 split ────────────────────────────────────────────────────────── */
+
+.rssc-classes-split {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #DDDDD6;
+  border-radius: 16px;
+  background: #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(23, 23, 23, 0.04), 0 4px 12px rgba(23, 23, 23, 0.04);
+}
+
+/* ─── Calendar pane (left) ───────────────────────────────────────────────── */
+
+.rssc-classes-cal-pane {
+  border-right: 1px solid #EBEBЕ7;
+  padding: 24px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+  border-right: 1px solid #E8E8E3;
+}
+
+/* ─── Month navigation ───────────────────────────────────────────────────── */
+
+.rssc-cal-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.rssc-cal-nav-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #171717;
+  line-height: 20px;
+}
+
+.rssc-cal-nav-btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid #E8E8E3;
+  border-radius: 8px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #4B4A45;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1),
+              border-color 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-cal-nav-btn:hover {
+  background: #F7F7F5;
+  border-color: #D1D1CC;
+}
+
+.rssc-cal-nav-btn:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* ─── Calendar grid (7 columns) ──────────────────────────────────────────── */
+
+.rssc-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.rssc-cal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* ─── Day headers ────────────────────────────────────────────────────────── */
+
+.rssc-cal-day-header {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 500;
+  color: #8C8A80;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ─── Calendar cell ──────────────────────────────────────────────────────── */
+
+.rssc-cal-cell {
+  appearance: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  min-height: 52px;
+  padding: 6px 4px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition:
+    background 120ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 120ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-cal-cell:hover:not(.rssc-cal-cell--selected) {
+  background: #F7F7F5;
+}
+
+.rssc-cal-cell--other {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+
+/* other-month days that are still clickable (to navigate) */
+.rssc-cal-cell--other {
+  opacity: 0.28;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.rssc-cal-cell--no-classes {
+  cursor: default;
+}
+
+/* Today */
+.rssc-cal-cell--today .rssc-cal-cell-day {
+  color: #3D5AFE;
+  font-weight: 700;
+}
+
+/* Selected */
+.rssc-cal-cell--selected {
+  background: #EEF2FF;
+  border-color: #C7D2FE;
+  box-shadow: inset 0 0 0 1px rgba(61, 90, 254, 0.08);
+}
+
+.rssc-cal-cell--selected .rssc-cal-cell-day {
+  color: #2F4AF6;
+  font-weight: 600;
+}
+
+.rssc-cal-cell--selected .rssc-cal-dot {
+  background: #5B6EF5;
+}
+
+.rssc-cal-cell--selected:hover {
+  background: #E7ECFF;
+  border-color: #AEBBFF;
+}
+
+.rssc-cal-cell:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+}
+
+/* ─── Day number ─────────────────────────────────────────────────────────── */
+
+.rssc-cal-cell-day {
+  font-size: 13px;
+  font-weight: 500;
+  color: #171717;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.rssc-cal-cell--other .rssc-cal-cell-day {
+  color: #8C8A80;
+}
+
+/* ─── Class dots ─────────────────────────────────────────────────────────── */
+
+.rssc-cal-cell-dots {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.rssc-cal-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #3D5AFE;
+  flex-shrink: 0;
+}
+
+/* ─── Day panel (right) ──────────────────────────────────────────────────── */
+
+.rssc-classes-day-pane {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 24px 24px 28px;
+}
+
+/* ─── Day heading ────────────────────────────────────────────────────────── */
+
+.rssc-classes-day-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.rssc-classes-day-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #171717;
+  line-height: 20px;
+}
+
+.rssc-classes-day-count {
+  font-size: 12px;
+  color: #8C8A80;
+  white-space: nowrap;
+}
+
+/* ─── Empty state ────────────────────────────────────────────────────────── */
+
+.rssc-classes-day-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #8C8A80;
+  text-align: center;
+  padding: 48px 24px;
+}
+
+/* ─── Coaching hours ─────────────────────────────────────────────────────── */
+
+.rssc-classes-coaching {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #F1F1EE;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rssc-classes-coaching-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8C8A80;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.rssc-classes-coaching-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rssc-classes-coaching-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rssc-classes-coaching-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #E8E8E3;
+  color: #4B4A45;
+  font-size: 9px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.rssc-classes-coaching-name {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 500;
+  color: #171717;
+}
+
+.rssc-classes-coaching-hours {
+  font-size: 13px;
+  font-weight: 600;
+  color: #171717;
+  font-variant-numeric: tabular-nums;
+}
+
+.rssc-classes-coaching-count {
+  font-size: 11px;
+  color: #8C8A80;
+  min-width: 56px;
+  text-align: right;
+}
+
+/* ─── Class list ─────────────────────────────────────────────────────────── */
+
+.rssc-classes-day-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ─── Class card ─────────────────────────────────────────────────────────── */
+
+.rssc-classes-day-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid #E8E8E3;
+  border-radius: 12px;
+  background: #FCFCFB;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1),
+              border-color 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-classes-day-card:hover {
+  background: #F7F7F5;
+  border-color: #D1D1CC;
+}
+
+.rssc-classes-day-card:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+
+/* Time */
+.rssc-classes-card-time {
+  font-size: 15px;
+  font-weight: 700;
+  color: #171717;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+  line-height: 20px;
+  flex-shrink: 0;
+  width: 44px;
+}
+
+/* Body */
+.rssc-classes-card-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.rssc-classes-card-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #171717;
+  line-height: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rssc-classes-card-meta {
+  font-size: 12px;
+  color: #8C8A80;
+  line-height: 16px;
+}
+
+/* Right side */
+.rssc-classes-card-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.rssc-classes-card-arrow {
+  font-size: 13px;
+  color: #C4C2BA;
+  margin-left: 2px;
+  transition: color 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-classes-day-card:hover .rssc-classes-card-arrow {
+  color: #3D5AFE;
+}

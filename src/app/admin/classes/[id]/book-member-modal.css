@@ -1,0 +1,149 @@
+/* ─── Dialog width override ──────────────────────────────────────────────── */
+
+.rssc-book-modal-dialog {
+  max-width: 520px;
+}
+
+/* ─── Search strip ───────────────────────────────────────────────────────── */
+
+.rssc-book-modal-search {
+  padding: 12px 20px;
+  border-bottom: 1px solid #F1F1EE;
+  flex-shrink: 0;
+}
+
+/* ─── Member list ────────────────────────────────────────────────────────── */
+
+.rssc-book-modal-list {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  max-height: 360px;
+}
+
+.rssc-book-modal-empty {
+  padding: 40px 24px;
+  text-align: center;
+  font-size: 13px;
+  color: #8C8A80;
+}
+
+/* ─── Member row ─────────────────────────────────────────────────────────── */
+
+.rssc-book-modal-row {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #F1F1EE;
+  width: 100%;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 100ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-book-modal-row:last-child {
+  border-bottom: none;
+}
+
+.rssc-book-modal-row:hover {
+  background: #F7F7F5;
+}
+
+.rssc-book-modal-row:focus-visible {
+  outline: none;
+  background: #F0F4FF;
+}
+
+/* Avatar */
+.rssc-book-modal-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #E8E8E3;
+  color: #4B4A45;
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+}
+
+/* Info */
+.rssc-book-modal-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.rssc-book-modal-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #171717;
+  line-height: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rssc-book-modal-meta {
+  font-size: 11px;
+  color: #8C8A80;
+  line-height: 16px;
+}
+
+/* Flags */
+.rssc-book-modal-flags {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+/* Action hint */
+.rssc-book-modal-action {
+  font-size: 12px;
+  font-weight: 500;
+  color: #C4C2BA;
+  flex-shrink: 0;
+  opacity: 0;
+  transition: opacity 100ms, color 100ms;
+}
+
+.rssc-book-modal-row:hover .rssc-book-modal-action {
+  opacity: 1;
+  color: #3D5AFE;
+}
+
+/* ─── Footer extras ──────────────────────────────────────────────────────── */
+
+.rssc-book-modal-footer-note {
+  font-size: 12px;
+  color: #8C8A80;
+  flex: 1;
+}
+
+.rssc-book-modal-cancel {
+  appearance: none;
+  background: transparent;
+  border: 1px solid #E8E8E3;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4B4A45;
+  cursor: pointer;
+  transition: background 100ms, border-color 100ms;
+}
+
+.rssc-book-modal-cancel:hover {
+  background: #F7F7F5;
+  border-color: #D1D1CC;
+}

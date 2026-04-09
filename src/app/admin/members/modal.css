@@ -1,0 +1,179 @@
+/* ─── Overlay ────────────────────────────────────────────────────────────── */
+
+.rssc-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 23, 23, 0.45);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  animation: rssc-modal-fade-in 160ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes rssc-modal-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ─── Dialog ─────────────────────────────────────────────────────────────── */
+
+.rssc-modal-dialog {
+  width: 100%;
+  max-width: 480px;
+  background: #FFFFFF;
+  border: 1px solid #E8E8E3;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(23, 23, 23, 0.06), 0 10px 28px rgba(23, 23, 23, 0.12);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 48px);
+  overflow: hidden;
+  animation: rssc-modal-slide-up 200ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes rssc-modal-slide-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0);   }
+}
+
+/* ─── Header ─────────────────────────────────────────────────────────────── */
+
+.rssc-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 24px;
+  border-bottom: 1px solid #F1F1EE;
+  flex-shrink: 0;
+}
+
+.rssc-modal-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+  color: #171717;
+}
+
+.rssc-modal-close {
+  appearance: none;
+  background: transparent;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #8C8A80;
+  flex-shrink: 0;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1), color 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-modal-close:hover {
+  background: #F1F1EE;
+  color: #171717;
+}
+
+.rssc-modal-close:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 1px #3D5AFE, 0 0 0 4px rgba(61, 90, 254, 0.14);
+}
+
+/* ─── Body ───────────────────────────────────────────────────────────────── */
+
+.rssc-modal-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.rssc-modal-intro {
+  margin: 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: #4B4A45;
+}
+
+.rssc-modal-section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8C8A80;
+}
+
+/* ─── Two-column field row ───────────────────────────────────────────────── */
+
+.rssc-modal-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* ─── Footer ─────────────────────────────────────────────────────────────── */
+
+.rssc-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 16px 24px;
+  border-top: 1px solid #F1F1EE;
+  flex-shrink: 0;
+}
+
+/* ─── Danger action button ───────────────────────────────────────────────── */
+
+.rssc-modal-btn-danger {
+  appearance: none;
+  border: none;
+  background: #D14343;
+  color: #FFFFFF;
+  border-radius: 10px;
+  padding: 0 16px;
+  height: 36px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1);
+  flex-shrink: 0;
+}
+
+.rssc-modal-btn-danger:hover {
+  background: #BA3232;
+}
+
+.rssc-modal-btn-danger:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 1px #D14343, 0 0 0 4px rgba(209, 67, 67, 0.18);
+}
+
+/* ─── Mobile ─────────────────────────────────────────────────────────────── */
+
+@media (max-width: 479px) {
+  .rssc-modal-row {
+    grid-template-columns: 1fr;
+  }
+
+  .rssc-modal-body {
+    padding: 20px;
+  }
+
+  .rssc-modal-header {
+    padding: 16px 20px;
+  }
+
+  .rssc-modal-footer {
+    padding: 12px 20px;
+  }
+}

@@ -1,0 +1,642 @@
+/* ─── Back link ──────────────────────────────────────────────────────────── */
+
+.rssc-class-detail-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: #8C8A80;
+  text-decoration: none;
+  margin-bottom: 4px;
+  transition: color 100ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-class-detail-back:hover {
+  color: #171717;
+}
+
+.rssc-class-detail-back:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ─── Page header extras ─────────────────────────────────────────────────── */
+
+.rssc-class-detail-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rssc-class-detail-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ─── Rail ───────────────────────────────────────────────────────────────── */
+
+.rssc-class-detail-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ─── Info grid ──────────────────────────────────────────────────────────── */
+
+.rssc-class-detail-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 12px;
+}
+
+.rssc-class-detail-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rssc-class-detail-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #8C8A80;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 16px;
+}
+
+.rssc-class-detail-value {
+  font-size: 13px;
+  color: #171717;
+  line-height: 18px;
+}
+
+/* ─── Capacity card ──────────────────────────────────────────────────────── */
+
+.rssc-class-detail-cap-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rssc-class-detail-cap-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.rssc-class-detail-cap-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #171717;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.rssc-class-detail-cap-total {
+  font-size: 16px;
+  font-weight: 400;
+  color: #8C8A80;
+}
+
+.rssc-class-detail-cap-bar {
+  height: 6px;
+  background: #F1F1EE;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.rssc-class-detail-cap-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 300ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-class-detail-cap-fill--normal {
+  background: #22C55E;
+}
+
+.rssc-class-detail-cap-fill--high {
+  background: #F59E0B;
+}
+
+.rssc-class-detail-cap-fill--full {
+  background: #EF4444;
+}
+
+.rssc-class-detail-checkin-stat {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #4B4A45;
+}
+
+.rssc-class-detail-checkin-icon {
+  color: #22C55E;
+  flex-shrink: 0;
+}
+
+.rssc-class-detail-waitlist-stat {
+  font-size: 12px;
+  color: #F59E0B;
+  font-weight: 500;
+}
+
+/* ─── Roster section ─────────────────────────────────────────────────────── */
+
+.rssc-class-detail-roster-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rssc-class-detail-section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 2px;
+}
+
+.rssc-class-detail-section-header--waitlist {
+  margin-top: 8px;
+}
+
+.rssc-class-detail-section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.rssc-class-detail-section-count {
+  font-size: 12px;
+  color: #8C8A80;
+}
+
+.rssc-class-detail-section-actions {
+  margin-left: auto;
+}
+
+/* ─── Roster table ───────────────────────────────────────────────────────── */
+
+.rssc-class-detail-roster {
+  border: 1px solid #DDDDD6;
+  border-radius: 16px;
+  background: #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(23, 23, 23, 0.04), 0 4px 12px rgba(23, 23, 23, 0.04);
+}
+
+.rssc-class-detail-roster--waitlist {
+  border-color: #F1E9D2;
+  background: #FFFDF6;
+}
+
+.rssc-class-detail-roster .rssc-table__scroll {
+  overflow-x: auto;
+}
+
+.rssc-class-detail-roster table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* ─── Roster table header ────────────────────────────────────────────────── */
+
+.rssc-class-detail-roster thead th {
+  height: 38px;
+  padding: 0 14px;
+  text-align: left;
+  background: #FCFCFB;
+  border-bottom: 1px solid #E8E8E3;
+  color: #8C8A80;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.rssc-class-detail-roster--waitlist thead th {
+  background: #FEF9EE;
+  border-bottom-color: #F1E9D2;
+}
+
+.rssc-class-detail-roster thead th:last-child {
+  text-align: right;
+}
+
+/* ─── Roster table rows ──────────────────────────────────────────────────── */
+
+.rssc-class-detail-roster tbody tr {
+  border-bottom: 1px solid #F1F1EE;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-class-detail-roster tbody tr:last-child {
+  border-bottom: none;
+}
+
+.rssc-class-detail-roster--waitlist tbody tr {
+  border-bottom-color: #F5EDDA;
+}
+
+.rssc-class-detail-roster-row--linked {
+  cursor: pointer;
+}
+
+.rssc-class-detail-roster-row--linked:hover {
+  background: #F7F7F5;
+}
+
+/* ─── Roster table cells ─────────────────────────────────────────────────── */
+
+.rssc-class-detail-roster tbody td {
+  padding: 10px 14px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.rssc-class-detail-roster tbody td:last-child {
+  text-align: right;
+}
+
+/* ─── Member cell ────────────────────────────────────────────────────────── */
+
+.rssc-class-detail-member-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rssc-class-detail-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #E8E8E3;
+  color: #4B4A45;
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+}
+
+.rssc-class-detail-avatar--waitlist {
+  background: #F1E9D2;
+  color: #92670A;
+}
+
+.rssc-class-detail-member-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #171717;
+}
+
+.rssc-class-detail-no-profile {
+  display: flex;
+  align-items: center;
+  color: #C4C2BA;
+}
+
+/* ─── Flags cell ─────────────────────────────────────────────────────────── */
+
+.rssc-class-detail-flags {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rssc-class-detail-no-flags {
+  font-size: 13px;
+  color: #C4C2BA;
+}
+
+/* ─── Check-in toggle button ─────────────────────────────────────────────── */
+
+.rssc-class-detail-checkin-btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid #E8E8E3;
+  border-radius: 7px;
+  padding: 4px 10px 4px 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1),
+              border-color 120ms cubic-bezier(0.2, 0, 0, 1);
+  white-space: nowrap;
+}
+
+/* Not checked in — default */
+.rssc-class-detail-checkin-btn:not(.rssc-class-detail-checkin-btn--in) {
+  border-color: #E8E8E3;
+}
+
+.rssc-class-detail-checkin-btn:not(.rssc-class-detail-checkin-btn--in):hover {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+}
+
+/* Checked in */
+.rssc-class-detail-checkin-btn--in {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+}
+
+.rssc-class-detail-checkin-btn--in:hover {
+  background: #DCFCE7;
+  border-color: #4ADE80;
+}
+
+.rssc-class-detail-checkin-btn:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+}
+
+/* Indicator dot/circle */
+.rssc-class-detail-checkin-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid #C4C2BA;
+  flex-shrink: 0;
+  transition: background 120ms, border-color 120ms;
+}
+
+.rssc-class-detail-checkin-btn:not(.rssc-class-detail-checkin-btn--in):hover
+  .rssc-class-detail-checkin-indicator {
+  border-color: #22C55E;
+  background: #22C55E;
+}
+
+.rssc-class-detail-checkin-btn--in .rssc-class-detail-checkin-indicator {
+  background: #22C55E;
+  border-color: #22C55E;
+}
+
+/* Label */
+.rssc-class-detail-checkin-btn-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #8C8A80;
+  transition: color 120ms;
+}
+
+.rssc-class-detail-checkin-btn:not(.rssc-class-detail-checkin-btn--in):hover
+  .rssc-class-detail-checkin-btn-label {
+  color: #16A34A;
+}
+
+.rssc-class-detail-checkin-btn--in .rssc-class-detail-checkin-btn-label {
+  color: #16A34A;
+}
+
+/* Capacity checked-in stat (rail) */
+.rssc-class-detail-checkin-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.rssc-class-detail-checkin-stat-num {
+  font-size: 14px;
+  font-weight: 600;
+  color: #22C55E;
+  font-variant-numeric: tabular-nums;
+}
+
+.rssc-class-detail-checkin-stat-label {
+  font-size: 12px;
+  color: #4B4A45;
+}
+
+/* ─── View/profile link ──────────────────────────────────────────────────── */
+
+.rssc-class-detail-view-link {
+  font-size: 12px;
+  font-weight: 500;
+  color: #3D5AFE;
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 120ms cubic-bezier(0.2, 0, 0, 1);
+  white-space: nowrap;
+}
+
+.rssc-class-detail-roster-row--linked:hover .rssc-class-detail-view-link {
+  opacity: 1;
+}
+
+.rssc-class-detail-view-link:focus-visible {
+  opacity: 1;
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ─── Waitlist position ──────────────────────────────────────────────────── */
+
+.rssc-class-detail-waitlist-pos {
+  font-size: 12px;
+  font-weight: 600;
+  color: #92670A;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─── Waitlist note (when count from class data, no roster entries) ──────── */
+
+.rssc-class-detail-waitlist-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #FFFDF6;
+  border: 1px solid #F1E9D2;
+  border-radius: 10px;
+}
+
+.rssc-class-detail-waitlist-note-text {
+  font-size: 12px;
+  color: #8C8A80;
+}
+
+/* ─── Waitlist promote button ────────────────────────────────────────────── */
+
+.rssc-class-detail-promote-btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid #E8E8E3;
+  border-radius: 7px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #4B4A45;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1),
+              border-color 120ms cubic-bezier(0.2, 0, 0, 1),
+              color 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.rssc-class-detail-promote-btn:hover:not(:disabled) {
+  background: #EEF1FF;
+  border-color: #A5B4FC;
+  color: #3D5AFE;
+}
+
+.rssc-class-detail-promote-btn:focus-visible {
+  outline: 2px solid #3D5AFE;
+  outline-offset: 2px;
+}
+
+.rssc-class-detail-promote-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ─── Coach prep section ──────────────────────────────────────────────────── */
+
+.rssc-class-prep {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.rssc-class-prep-card {
+  background: #FAFBFF;
+  border: 1px solid #E0E7FF;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ─── Section label ───────────────────────────────────────────────────────── */
+
+.rssc-class-prep-block-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8C8A80;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+/* ─── Workout content ─────────────────────────────────────────────────────── */
+
+.rssc-class-prep-no-workout {
+  margin: 0;
+  font-size: 13px;
+  color: #C4C2BA;
+  font-style: italic;
+}
+
+.rssc-class-prep-workout-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rssc-class-prep-part {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rssc-class-prep-part-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rssc-class-prep-part-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  background: #EEF2FF;
+  color: #3D5AFE;
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.rssc-class-prep-part-badge--b {
+  background: #F0FDF4;
+  color: #16A34A;
+}
+
+.rssc-class-prep-movement {
+  font-size: 14px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.rssc-class-prep-prescription {
+  font-size: 13px;
+  color: #8C8A80;
+}
+
+.rssc-class-prep-cues {
+  margin: 0 0 0 26px;
+  font-size: 12px;
+  color: #6B6963;
+  line-height: 18px;
+  font-style: italic;
+  padding-left: 10px;
+  border-left: 2px solid #E0E7FF;
+}
+
+.rssc-class-prep-part--b {
+  padding-top: 8px;
+  border-top: 1px solid #E8E8F5;
+}
+
+.rssc-class-prep-part-b-text {
+  margin: 0 0 0 26px;
+  font-family: inherit;
+  font-size: 13px;
+  color: #4B4A45;
+  line-height: 20px;
+  white-space: pre-wrap;
+}
+
+/* ─── Divider ────────────────────────────────────────────────────────────── */
+
+.rssc-class-prep-divider {
+  height: 1px;
+  background: #E0E7FF;
+}
+
+/* ─── Briefing ────────────────────────────────────────────────────────────── */
+
+.rssc-class-prep-briefing-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+/* ─── Post-class coaching notes ──────────────────────────────────────────── */
+
+.rssc-class-prep-coach-notes {
+  padding-top: 2px;
+}
+
+/* ─── Empty state ────────────────────────────────────────────────────────── */
+
+.rssc-class-detail-empty {
+  padding: 32px 24px;
+  text-align: center;
+  color: #8C8A80;
+  font-size: 13px;
+}

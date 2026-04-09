@@ -1,0 +1,4 @@
+interface:
+  display_name: "RSSC UI System Codex"
+  short_description: "default rise stronger product and ui system context"
+  default_prompt: "Apply the RSSC product, UX, UI, and implementation system to this Rise Stronger request."
